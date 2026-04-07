@@ -1,0 +1,19 @@
+/* TEAM */
+  Founder / Engineer / Writer: Anurag Srivastav Thammera
+  Site: https://anuragsrivastavthammera.me
+  Email: anuragsrivastavthammera@gmail.com
+  LinkedIn: https://www.linkedin.com/in/anuragsrivatsav/
+  Twitter: @ThammeraAnurag
+  Location: Hyderabad, India
+
+/* COMPANY */
+  KrAIonyX: https://kraionyx.com
+  
+
+/* THANKS */
+  To the open source community, and the giants on whose shoulders we stand.
+  
+/* SITE */
+  Standards: HTML5, CSS3, ES6+
+  Components: React, Tailwind, Shadcn UI
+  Software: VS Code, Vite, Next.js

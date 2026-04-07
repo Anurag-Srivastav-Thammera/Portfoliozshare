@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <!-- Home Page -->
+  <url>
+    <loc>https://anuragsrivastavthammera.me/</loc>
+    <lastmod>2026-01-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- About Page -->
+  <url>
+    <loc>https://anuragsrivastavthammera.me/about</loc>
+    <lastmod>2026-01-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://anuragsrivastavthammera.me/Images/Anurag-Srivastav-Thammera-ProfilePicture.png</image:loc>
+      <image:title>Anurag Srivastav Thammera - Agentic AI Engineer</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://anuragsrivastavthammera.me/Images/Anurag-srivastav-thammera-igita.jpg</image:loc>
+      <image:title>KrAiGita - AI Spiritual &amp; Professional Psychiatrist</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://anuragsrivastavthammera.me/Images/Anurag-srivastav-thammera-Neurodesk.jpg</image:loc>
+      <image:title>KrAIsphere AI - Personal Intelligence System</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://anuragsrivastavthammera.me/Images/Anurag-srivastav-thammera-DreamForgeNarrative.jpg</image:loc>
+      <image:title>DreamForge Narrative - AI Powered Creative Engine</image:title>
+    </image:image>
+  </url>
+
+  <!-- Writer Page -->
+  <url>
+    <loc>https://anuragsrivastavthammera.me/writer</loc>
+    <lastmod>2026-01-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url> 
+
+  <!-- Company/KrAIonyX Page -->
+  <url>
+    <loc>https://anuragsrivastavthammera.me/company</loc>
+    <lastmod>2026-01-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  
+  <!-- Fun Stats Page -->
+  <url>
+    <loc>https://anuragsrivastavthammera.me/fun-stats</loc>
+    <lastmod>2026-01-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <!-- Blog Page -->
+  <url>
+    <loc>https://anuragsrivastavthammera.me/blog</loc>
+    <lastmod>2026-01-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Blog Posts -->
+  <url>
+    <loc>https://anuragsrivastavthammera.me/blog/1</loc>
+    <lastmod>2026-01-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://anuragsrivastavthammera.me/blog/2</loc>
+    <lastmod>2026-01-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://anuragsrivastavthammera.me/blog/3</loc>
+    <lastmod>2026-01-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://anuragsrivastavthammera.me/blog/4</loc>
+    <lastmod>2026-01-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://anuragsrivastavthammera.me/blog/5</loc>
+    <lastmod>2026-01-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://anuragsrivastavthammera.me/blog/6</loc>
+    <lastmod>2026-01-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>

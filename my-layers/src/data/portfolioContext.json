@@ -1,0 +1,36 @@
+{
+  "about": {
+    "name": "Anurag Srivastav Thammera",
+    "title": "AI Consultant and Agentic AI Engineer",
+    "location": "Hyderabad, Telangana",
+    "experience": "1+ Years",
+    "bio": "I’m an AI agentic engineer who enjoys turning wild ideas into working reality. I run KrAIonyX, where I focus on building unique products that blend sci-fi imagination with the depth of Indian mythology and history. When I’m not deep in code, you'll find me writing stories, experimenting with new tech, or wandering into topics like humanoid robots, AI, future sciences, and anything that bends the limits of what we think is possible.",
+    "skills": [
+      "AI Agents",
+      "Agentic AI Development",
+      "System Architecture",
+      "Creative Writing"
+    ]
+  },
+  "company": {
+    "name": "KrAIonyX",
+    "vision": "Create a world where intelligent systems work alongside people — amplifying creativity, enabling massive productivity, and unlocking new frontiers in science, engineering, and storytelling.",
+    "philosophy": [
+      "Uncompromising Speed: Milliseconds matter.",
+      "Absolute Precision: Accuracy isn't optional.",
+      "Radical Utility: Technology exists to serve.",
+      "Zero Compromise: Excellence isn't negotiable."
+    ],
+    "mission": "To architect systems that redefine what's achievable—operating at speeds that blur the line between thought and execution."
+  },
+  "writer": {
+    "experience": "1 Years",
+    "tagline": "Crafting Worlds Through Ink & Soul",
+    "philosophy": "I write because the world is too loud, and the page is the only place where I can truly listen. It is my emotional anchor in a drifting sea of noise. Every story is a vessel for a feeling I couldn't speak, a memory I couldn't hold, or a dream I couldn't wake from.",
+    "themes": [
+      "Contemporary themes",
+      "Imaginative narratives",
+      "Visual Storytelling"
+    ]
+  }
+}
